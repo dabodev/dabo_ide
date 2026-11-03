@@ -36,13 +36,13 @@ force-sort-within-sections = false
 
 [project]
 name = "dabo-ide"
-version = "2026.0.12"
+version = "2026.0.13"
 description = "Visual tools for developing Dabo applications"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "dabo",
-    "pillow>=11.0.0",
+    "pillow>=13.0.0",
     "reportlab>=4.2.5",
     "wxpython>=4.2.2",
 ]
