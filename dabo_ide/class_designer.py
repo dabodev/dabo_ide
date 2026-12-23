@@ -78,28 +78,28 @@ from dabo.ui import dTreeView
 from dabo.ui.dialogs import Wizard
 from dabo.ui.dialogs import WizardPage
 
-import class_designer_menu
-from class_designer_components import LayoutBasePanel
-from class_designer_components import LayoutBorderSizer
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
-from class_designer_components import NoSizerBasePanel
-from class_designer_components import classFlagProp
-from class_designer_components import szItemDefaults
-from class_designer_control_mixin import ClassDesignerControlMixin as cmix
-from class_designer_custom_property_dialog import ClassDesignerCustomPropertyDialog
-from class_designer_editor import EditorForm
-from class_designer_exceptions import PropertyUpdateException
-from class_designer_form_mixin import ClassDesignerFormMixin
-from class_designer_pem_form import PemForm
-from class_designer_sizer_palette import SizerPaletteForm
-from editor import EditorForm as TextEditorForm
+from dabo_ide import class_designer_menu
+from dabo_ide.class_designer_components import LayoutBasePanel
+from dabo_ide.class_designer_components import LayoutBorderSizer
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_components import NoSizerBasePanel
+from dabo_ide.class_designer_components import classFlagProp
+from dabo_ide.class_designer_components import szItemDefaults
+from dabo_ide.class_designer_control_mixin import ClassDesignerControlMixin as cmix
+from dabo_ide.class_designer_custom_property_dialog import ClassDesignerCustomPropertyDialog
+from dabo_ide.class_designer_editor import EditorForm
+from dabo_ide.class_designer_exceptions import PropertyUpdateException
+from dabo_ide.class_designer_form_mixin import ClassDesignerFormMixin
+from dabo_ide.class_designer_pem_form import PemForm
+from dabo_ide.class_designer_sizer_palette import SizerPaletteForm
+from dabo_ide.editor import EditorForm as TextEditorForm
 
 dabo_module = settings.get_dabo_package()
 
-CAPTION_EDITOR = "./caption_editor.cdxml"
+CAPTION_EDITOR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "caption_editor.cdxml")
 
 
 class PageInfoDialog(dOkCancelDialog):
@@ -4638,5 +4638,10 @@ if __name__ == '__main__':
     )
 
 
+def main():
+    """Entry point for the `class-designer` command."""
+    ClassDesigner(sys.argv[1:])
+
+
 if __name__ == "__main__":
-    clsDes = ClassDesigner(sys.argv[1:])
+    main()

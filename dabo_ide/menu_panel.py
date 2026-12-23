@@ -14,7 +14,7 @@ from dabo.ui import dPanel
 from dabo.ui import dSizerH
 from dabo.ui import dSizerV
 
-from menu_designer_components import MenuSaverMixin
+from dabo_ide.menu_designer_components import MenuSaverMixin
 
 FONT_SIZE_DIFF = 2
 VBASE_BACKCOLOR = "#eeeeee"

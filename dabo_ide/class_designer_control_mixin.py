@@ -62,13 +62,13 @@ from dabo.ui import dTimer
 from dabo.ui import dToggleButton
 from dabo.ui import dTreeView
 
-from class_designer_components import LayoutBorderSizer
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSaverMixin
-from class_designer_components import LayoutSizer
-from class_designer_components import classFlagProp
-from class_designer_exceptions import PropertyUpdateException
+from dabo_ide.class_designer_components import LayoutBorderSizer
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSaverMixin
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import classFlagProp
+from dabo_ide.class_designer_exceptions import PropertyUpdateException
 
 dabo_module = settings.get_dabo_package()
 

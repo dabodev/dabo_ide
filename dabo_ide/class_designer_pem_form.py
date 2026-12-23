@@ -17,15 +17,15 @@ from dabo.ui import dTextBox
 from dabo.ui import dToggleButton
 from dabo.ui import dTreeView
 
-import class_designer_menu
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
-from class_designer_method_sheet import MethodSheet
-from class_designer_object_property_sheet import ObjectPropertySheet
-from class_designer_prop_sheet import PropSheet
-from class_designer_tree_sheet import TreeSheet
+from dabo_ide import class_designer_menu
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_method_sheet import MethodSheet
+from dabo_ide.class_designer_object_property_sheet import ObjectPropertySheet
+from dabo_ide.class_designer_prop_sheet import PropSheet
+from dabo_ide.class_designer_tree_sheet import TreeSheet
 
 
 class PemForm(dForm):

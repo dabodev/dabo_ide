@@ -8,12 +8,12 @@ from dabo.ui import dGrid
 from dabo.ui import dPanel
 from dabo.ui import dSizer
 
-from class_designer_components import LayoutBasePanel
-from class_designer_components import LayoutBorderSizer
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_components import LayoutBasePanel
+from dabo_ide.class_designer_components import LayoutBorderSizer
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
 
 
 class ObjectPropertySheet(dPanel):

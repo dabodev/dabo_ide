@@ -29,12 +29,12 @@ from dabo.ui import dSizer
 from dabo.ui import dSplitter
 from dabo.ui.dialogs import HotKeyEditor
 
-from class_designer_components import LayoutBorderSizer
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
-from class_designer_exceptions import PropertyUpdateException
+from dabo_ide.class_designer_components import LayoutBorderSizer
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_exceptions import PropertyUpdateException
 
 dabo_module = settings.get_dabo_package()
 

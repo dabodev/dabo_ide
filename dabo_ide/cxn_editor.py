@@ -27,7 +27,7 @@ from dabo.ui import dPanel
 from dabo.ui import dSizer
 from dabo.ui import dTextBox
 
-import home_directory_status_bar
+from dabo_ide import home_directory_status_bar
 
 dabo_module = settings.get_dabo_package()
 
@@ -612,5 +612,10 @@ def run_editor(filepaths=None):
     app.start()
 
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the `cxn-editor` command."""
     run_editor(filepaths=sys.argv[1:])
+
+
+if __name__ == "__main__":
+    main()

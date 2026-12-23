@@ -15,7 +15,7 @@ from dabo.ui import dSizer
 from dabo.ui import dSpinner
 from dabo.ui import dToolForm
 
-from class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_components import LayoutSpacerPanel
 
 
 class ContentBoxSizerPanel(dPanel):

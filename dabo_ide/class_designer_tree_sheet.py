@@ -25,16 +25,16 @@ from dabo.ui import makeProxyProperty
 from dabo.ui.dialogs import Wizard
 from dabo.ui.dialogs import WizardPage
 
-import class_designer_menu
-from class_designer_components import LayoutBasePanel
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
-from class_designer_components import NoSizerBasePanel
-from drag_handle import DragHandle
-from menu_designer_components import SeparatorPanel
-from menu_panel import MenuPanel
+from dabo_ide import class_designer_menu
+from dabo_ide.class_designer_components import LayoutBasePanel
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_components import NoSizerBasePanel
+from dabo_ide.drag_handle import DragHandle
+from dabo_ide.menu_designer_components import SeparatorPanel
+from dabo_ide.menu_panel import MenuPanel
 
 
 class TreeSheet(dPanel):

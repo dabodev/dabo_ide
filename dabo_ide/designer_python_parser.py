@@ -10,7 +10,7 @@ import os
 import re
 import textwrap
 
-from designer_python_generator import _CLASS_SHORT_NAME
+from dabo_ide.designer_python_generator import _CLASS_SHORT_NAME
 
 # These are the sizer classes we recognise in the generated source
 _SIZER_CLASS_NAMES = frozenset(["dSizer", "dBorderSizer", "dGridSizer"])

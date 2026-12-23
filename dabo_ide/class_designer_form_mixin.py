@@ -37,19 +37,19 @@ from dabo.ui import dToolForm
 from dabo.ui import dTreeView
 from dabo.ui.dialogs import Wizard
 
-import class_designer_menu
-from class_designer_components import LayoutBasePanel
-from class_designer_components import LayoutBorderSizer
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutPanel
-from class_designer_components import LayoutSaverMixin
-from class_designer_components import LayoutSizer
-from class_designer_components import LayoutSpacerPanel
-from class_designer_components import NoSizerBasePanel
-from class_designer_components import classFlagProp
-from class_designer_control_mixin import ClassDesignerControlMixin as dcm
-from drag_handle import DragHandle
-from wizards.quick_layout_wizard import QuickLayoutWizard
+from dabo_ide import class_designer_menu
+from dabo_ide.class_designer_components import LayoutBasePanel
+from dabo_ide.class_designer_components import LayoutBorderSizer
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutPanel
+from dabo_ide.class_designer_components import LayoutSaverMixin
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.class_designer_components import LayoutSpacerPanel
+from dabo_ide.class_designer_components import NoSizerBasePanel
+from dabo_ide.class_designer_components import classFlagProp
+from dabo_ide.class_designer_control_mixin import ClassDesignerControlMixin as dcm
+from dabo_ide.drag_handle import DragHandle
+from dabo_ide.wizards.quick_layout_wizard import QuickLayoutWizard
 
 
 class ClassDesignerFormMixin(LayoutSaverMixin):

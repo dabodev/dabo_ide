@@ -39,8 +39,8 @@ from dabo.ui import dTreeView
 from dabo.ui.dialogs import Wizard
 from dabo.ui.dialogs import WizardPage
 
-from class_designer_exceptions import PropertyUpdateException
-from drag_handle import DragHandle
+from dabo_ide.class_designer_exceptions import PropertyUpdateException
+from dabo_ide.drag_handle import DragHandle
 
 dabo_module = settings.get_dabo_package()
 

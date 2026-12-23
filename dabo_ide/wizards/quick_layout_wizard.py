@@ -13,9 +13,9 @@ from dabo.localization import _
 from dabo.ui.dialogs import Wizard as Wizard
 from dabo.ui.dialogs import WizardPage as WizardPage
 
-from class_designer_components import LayoutGridSizer
-from class_designer_components import LayoutSizer
-from wizards import qlw_image_data as ImageData
+from dabo_ide.class_designer_components import LayoutGridSizer
+from dabo_ide.class_designer_components import LayoutSizer
+from dabo_ide.wizards import qlw_image_data as ImageData
 
 
 class PgConnectionSelect(WizardPage):

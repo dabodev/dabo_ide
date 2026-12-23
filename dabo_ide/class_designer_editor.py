@@ -18,7 +18,7 @@ from dabo.ui import dMenu
 from dabo.ui import dPanel
 from dabo.ui import dSizer
 
-import class_designer_menu
+from dabo_ide import class_designer_menu
 
 dabo_module = settings.get_dabo_package()
 
