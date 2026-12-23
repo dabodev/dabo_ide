@@ -36,7 +36,7 @@ force-sort-within-sections = false
 
 [project]
 name = "dabo-ide"
-version = "2026.0.13"
+version = "2026.0.16"
 description = "Visual tools for developing Dabo applications"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -47,18 +47,19 @@ dependencies = [
     "wxpython>=4.2.2",
 ]
 
+[project.scripts]
+class-designer = "dabo_ide.class_designer:main"
+cxn-editor = "dabo_ide.cxn_editor:main"
+pref-editor = "dabo_ide.pref_editor:main"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
-[tool.hatch.build]
-# Only include real Python packages by default
-only-packages = true
-
-[tool.uv]
-# This is an application run in place, not an installable library —
-# skip building/installing it as a wheel.
-package = false
+[tool.hatch.build.targets.wheel]
+# The package's data files (.cdxml, .mnxml, .png, wizard templates, ...)
+# are included along with the modules.
+packages = ["dabo_ide"]
 
 [tool.uv.sources]
 dabo = { path = "../dabo", editable = true }
