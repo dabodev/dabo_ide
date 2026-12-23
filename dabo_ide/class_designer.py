@@ -1680,6 +1680,8 @@ class ClassDesigner(dApp):
                 isAddingSelfProps = propSource == selfProps
                 dct = (propDict, selfPropDict)[isAddingSelfProps]
                 sz = dGridSizer(MaxCols=2, HGap=8, VGap=5)
+                # Controls go in the border box when there is one.
+                ctlParent = dlg
                 if hasBoth:
                     if isAddingSelfProps:
                         # Add a separator between sections if there are props
@@ -1687,6 +1689,7 @@ class ClassDesigner(dApp):
                         hsz.appendSpacer(6)
 
                     bx = dBorderSizer(dlg)
+                    ctlParent = bx.Box
                     if propSource == szProps:
                         bx.Caption = _("Controlling Sizer Properties")
                     else:
@@ -1711,27 +1714,27 @@ class ClassDesigner(dApp):
                         elif isInVert and lowprop.endswith("valign"):
                             # Not needed
                             continue
-                        ctl = dDropdownList(dlg)
+                        ctl = dDropdownList(ctlParent)
                         if lowprop.endswith("halign"):
                             ctl.Choices = ["Left", "Center", "Right"]
                         else:
                             ctl.Choices = ["Top", "Middle", "Bottom"]
                         ctl.StringValue = val
                     elif lowprop == "orientation":
-                        ctl = dDropdownList(dlg)
+                        ctl = dDropdownList(ctlParent)
                         ctl.Choices = ["Horizontal", "Vertical"]
                         ctl.StringValue = val
                     elif isinstance(val, bool):
-                        ctl = dCheckBox(dlg, Value=val)
+                        ctl = dCheckBox(ctlParent, Value=val)
                     elif isinstance(val, int):
-                        ctl = dSpinner(dlg, Value=val, Max=999999, Min=0)
+                        ctl = dSpinner(ctlParent, Value=val, Max=999999, Min=0)
                         if val == 0:
                             ctl.Value = 1
                             ctl.Value = 0
                     else:
-                        ctl = dTextBox(dlg, Value=val)
+                        ctl = dTextBox(ctlParent, Value=val)
                     # Create the label
-                    lbl = dLabel(dlg, Caption=prop.replace(prefix, ""))
+                    lbl = dLabel(ctlParent, Caption=prop.replace(prefix, ""))
 
                     # TOOLTIP
                     #                    ctl.ToolTipText =

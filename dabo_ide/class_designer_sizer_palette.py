@@ -240,7 +240,8 @@ class AbstractSizerPanel(dPanel):
 
     def afterInit(self):
         self.Sizer = dBorderSizer(self, "v", Caption=self._cap)
-        self.pgf = self.pgfClass(self)
+        # Items in a border sizer must be children of its box.
+        self.pgf = self.pgfClass(self.Sizer.Box)
         self.Sizer.append(self.pgf, halign="center")
         self.DynamicVisible = self.notBlank
 
